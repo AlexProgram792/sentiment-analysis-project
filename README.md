@@ -37,6 +37,9 @@ sentiment-analysis-project/
 └── outputs/
 └── visualizations/
 
+## 📊 Данные
+- Скачай датасет [IMDB Reviews](https://www.kaggle.com/lakshmi25npathi/imdb-dataset-of-50k-movie-reviews) и положи в `data/raw/`
+
 ## 📈 Результаты
 - Модель достигла **точности ~89%**
 - Важные признаки: "great", "excellent", "not bad", "terrible"
@@ -61,3 +64,4 @@ sentiment-analysis-project/
 ## 🧑‍💻 Автор
 
 С уважением, AlexProgram
+
